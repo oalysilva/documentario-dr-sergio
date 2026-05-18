@@ -21,7 +21,6 @@ function App() {
                   <li><a href="#equipe" onClick={() => setIsMenuOpen(false)}>Equipe</a></li>
                   <li><a href="#lancamento" onClick={() => setIsMenuOpen(false)}>Lançamento</a></li>
                   <li><a href="#apoio" onClick={() => setIsMenuOpen(false)}>Apoio</a></li>
-                  <li><a href="#contato" onClick={() => setIsMenuOpen(false)}>Contato</a></li>
               </ul>
           </div>
       </nav>
@@ -310,7 +309,6 @@ function App() {
                               <li><a href="#equipe" style={{color: '#FFF', textDecoration: 'none'}}>Equipe</a></li>
                               <li><a href="#lancamento" style={{color: '#FFF', textDecoration: 'none'}}>Lançamento</a></li>
                               <li><a href="#apoio" style={{color: '#FFF', textDecoration: 'none'}}>Apoio</a></li>
-                              <li><a href="#contato" style={{color: '#FFF', textDecoration: 'none'}}>Contato</a></li>
                           </ul>
                       </div>
                       <div>
