@@ -214,7 +214,7 @@ function App() {
                           <p className="text-box" style={{fontSize: '0.9rem', textAlign: 'left'}}>Douglas Coelho acompanha o projeto desde as primeiras gravações, realizadas em 2013. Ao lado de Nádia, participou da construção inicial do documentário e da preservação desse material ao longo dos anos. Sua atuação contribui para transformar as falas de Dr. Sérgio em um registro audiovisual de memória, história e pertencimento.</p>
                       </div>
                       <div className="team-member">
-                          <div className="team-name">Estela</div>
+                          <div className="team-name">Estela Gueber de Mello</div>
                           <div className="team-role">Atriz Mirim</div>
                           <p className="text-box" style={{fontSize: '0.9rem', textAlign: 'left'}}>Estela interpreta a menina que atravessa o documentário com curiosidade, leveza e inocência. Sua personagem representa o olhar de uma criança tentando compreender a história de Dr. Sérgio e a importância de sua presença para a cidade da Lapa.</p>
                       </div>
@@ -297,7 +297,7 @@ function App() {
                           <strong>Direção e roteiro:</strong> Nádia Burda<br/>
                           <strong>Direção de fotografia e edição:</strong> Douglas Coelho<br/>
                           <strong>Direção de fotografia, edição, direção de arte e marketing:</strong> Alyson Silva<br/>
-                          <strong>Atriz mirim:</strong> Estela
+                          <strong>Atriz mirim:</strong> Estela Gueber de Mello
                       </p>
                   </div>
                   <div className="grid-2">
